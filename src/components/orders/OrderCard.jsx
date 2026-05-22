@@ -1,0 +1,6 @@
+const OrderCard = () => {
+    return (
+        <h1>Order Card</h1>
+    );
+}   
+export default OrderCard;   
